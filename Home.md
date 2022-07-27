@@ -1,1 +1,1 @@
-Welcome to the aom-av1-psy wiki!
+Welcome to the aom-av1-psy wiki.
